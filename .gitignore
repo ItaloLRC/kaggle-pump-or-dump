@@ -1,0 +1,9 @@
+data/
+*.parquet
+*.csv
+*.pkl
+*.npz
+*.sqlite3
+*.log
+__pycache__/
+features_manuais/fe_manual.py
